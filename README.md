@@ -9,7 +9,11 @@ An end-to-end business intelligence and visual storytelling dashboard built in *
 ## 📌 Project Overview
 
 This interactive 3-page Power BI report explores the growth and performance of Airbnb across major global cities. It transforms raw listing and review records into executive KPIs, Pareto market-share breakdowns, seasonal travel trends, and trust verification matrices to uncover what drives supply growth and guest satisfaction.
+## 🖼️ Dashboard Previews
 
+| Page 1 | Page 2 | Page 3 |
+| :---: | :---: | :---: |
+| ![Page 1](dashboard_page_1.png) | ![Page 2](dashboard_page_2.png) | ![Page 3](dashboard_page_3.png) |
 ---
 
 ## 🗂️ Data Model & Architecture
